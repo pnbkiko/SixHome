@@ -122,6 +122,9 @@ class Texla extends Automobile1 {
     public void brake() {
         if (speed > 0) {
             speed -= brakingSpeed;
+            if (speed < 0) {
+                speed = 0;
+            }
         }
         else {
             speed = 0;
